@@ -1,0 +1,523 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+html,body{
+    height: 100%;
+    width: 100%;
+}
+main{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+    display: grid;
+    grid-template-columns: 22% 19% 7% 27% 21%;
+    grid-template-rows: 29% 22% 7% 18% 16%;
+    gap: 12px;
+
+    grid-template-areas: 
+    "left-top top-center1 top-center1 top-center2 right-top"
+    "left-top center center center right-top"
+    "left-bottom center center center right-top"
+    "left-bottom center center center right-bottom"
+    "left-bottom bottom-center1 bottom-center2 bottom-center2 right-bottom"
+    ;
+}
+
+.left-top{
+    border-radius: 20px;
+    background-color: rgb(249, 232, 235);
+    grid-area: left-top;
+}
+.left-top h2{
+    margin: 7%;
+    color: black;
+}
+.left-top img{
+    position: absolute;
+    top: 12%;
+    left: 5%;
+}
+.left-top h1{
+    position: relative;
+    top: 30%;
+    left: 10%;
+    color: black;
+}
+.left-top p{
+    font-size: 12px;
+    position: relative;
+    top: 28%;
+    left: 10%;
+    color: black;
+}
+.button{
+    height: 9%;
+    width: 45%;
+    background-color: white;
+    position: relative;
+    top: 30%;
+    left: 5%;
+    border-radius: 15px;
+}
+.button h5{
+    color: black;
+    position: relative;
+    left: 10%;
+    top: 20%;
+}
+.button img{
+    position: absolute;
+    left: 85%;
+    top: 25%;
+}
+.left-bottom{
+    border-radius: 20px;
+    grid-area: left-bottom;
+    background-color: rgb(26, 26, 26);
+}
+.left-bottom h2{
+    margin: 8%;
+    color: white;
+}
+.left-bottom h2 span{
+    color: rgb(251, 201, 208);
+}
+.left-bottom img{
+    height: 38%;
+    width: 28%;
+    position: relative;
+    left: 12%;
+    bottom: 4%;
+}
+.arrow{
+    position: relative;
+    height: 12%;
+    width: 12%;
+    background-color: white;
+    border-radius: 35%;
+    bottom: 75%;
+    left: 80%;
+}
+.arrow img{
+    margin: 1%;
+    height: 82%;
+    width: 80%;
+    position: relative;
+    top: 5%;
+    left: 10%;
+    transform: rotate(-45deg);
+}
+.right-top{
+    border-radius: 20px;
+    grid-area: right-top;
+    background-color: white;
+}
+.right-top p{
+    position: relative;
+    top: 5%;
+    left: 10%;
+}
+.right-top h2{
+    position: relative;
+    top: 30%;
+    left: 10%;
+}
+.right-top h1{
+    position: relative;
+    top: 30%;
+}
+hr{
+    position: relative;
+    top: 30%;
+}
+.right-top h3{
+    position: relative;
+    top: 30%;
+    left: 10%;
+    color: red;
+}
+.right-top h6{
+    position: relative;
+    top: 25%;
+    left: 10%;
+}
+.menlogo{
+    height: 15%;
+    width: 25%;
+    background-color: rgb(245, 209, 215);
+    position: relative;
+    top: 15%;
+    left: 65%;
+    border-radius: 15px;
+}
+.menlogo img{
+    position: relative;
+    top: 12%;
+    left: 12%;
+}
+.ppl img{
+    position: absolute;
+    top: 4%;
+}
+.right-bottom{
+    border-radius: 20px;
+    grid-area: right-bottom;
+    background-color: white;
+}
+.right-bottom img{
+    position: relative;
+    left: 25%;
+    bottom: 10%;
+}
+.right-bottom h3{
+    position: relative;
+    width: 20%;
+    left: 33%;
+    bottom: 28%;
+    font-size: 35px;
+}
+.right-bottom h5{
+    position: relative;
+    bottom: 25%;
+    left: 38%;
+}
+.discoverbtn{
+    position: relative;
+    left: 20%;
+    bottom: 10%;
+    height: 15%;
+    width: 55%;
+    background-color: pink;
+    border-radius: 15px;
+}
+.discoverbtn p{
+    position: relative;
+    top: 25%;
+    left: 7%;
+}
+.discoverbtn img{
+    position: relative;
+    left: 80%;
+    bottom: 25%;
+}
+.center{
+    border-radius: 20px;
+    grid-area: center;
+    background-color: rgb(249, 232, 235)
+}
+.center img{
+    position: absolute  ;
+    left: 42%;
+    bottom: 18%;
+}
+.circle{
+    height: 250px;
+    width: 250px;
+    background-color: pink;
+    position: relative;
+    left: 34%;
+    top: 10%;
+    border-radius: 50%;
+}
+.lbox1{
+    position: absolute;
+    bottom: 40%;
+    left: 27%;
+    height: 15%;
+    width: 13%;
+    border-radius: 20px;
+    background-color: white;
+}
+.lbox1 h5{
+    margin-top: 8%;
+    margin-left: 8%;
+    color: black;
+}    
+.img1 img{
+    height: 20px;
+    position: absolute;
+    left: 75%;
+    bottom: 65%;
+
+}
+.img2 img{
+    height: 70px;
+    position: absolute;
+    top: 25%;
+    left: 12%;
+}
+.lbox2{
+    position: absolute;
+    height: 7%;
+    width: 13%;
+    left: 27%;
+    border-radius: 20px;
+    background-color: white;
+}
+.redbtn{
+    position: relative;
+    top: 10%;
+    left: 5%;
+    height: 80%;
+    width: 20%;
+    border-radius: 20px;
+    background-color: rgb(248, 132, 151);
+}
+.redbtn img{
+    height: 75%;
+    position: relative;
+    top: 15%;
+    left: 10%;
+}
+.lbox2 span{
+    color: black;
+    position: relative;
+    bottom: 70%;
+    left: 35%;
+    font-size: 15px;
+}
+.rbox1{
+    position: relative;
+    left: 68%;
+    bottom: 70%;
+    height: 40%;
+    width: 30%;
+    border-radius: 20px;
+    background-color: white;
+}
+.rbox1 p{
+    position: relative;
+    top: 12%;
+    left: 12%;
+    font-size: 90%;  
+}
+.rbox1 img{
+    position: relative;
+    left: 80%;
+    bottom: 2%;
+}
+.oneimg img{
+    position: absolute;
+    height: 55%;
+    left: 10%;
+    bottom: 10%;
+
+}
+.rbox2{
+    position: relative;
+    left: 68%;
+    bottom: 55%;
+    height: 35%;
+    width: 20%;
+    border-radius: 20px;
+    background-color: white;
+}
+.rcircle{
+    height: 35px;
+    width: 35px;
+    background-color: rgb(249, 232, 235);
+    border-radius: 20px;
+    position: relative;
+    top: 12%;
+    left: 12%;
+}
+.rcircle img{
+    position: relative;
+    left: 12%;
+    top: 12%;
+}
+.dotts img{
+    position: absolute;
+    bottom: 65%; 
+    left: 72%;  
+}
+.rbox2 h4{
+    position: absolute;
+    top: 45%;
+}
+.rbox2 h6{
+    position: absolute;
+    top: 60%;
+    left: 13%;
+}
+.rbox2 span{
+    font-size: 15px;
+    position: absolute;
+    top: 75%;
+    left: 12%;
+    color: aquamarine;
+}
+
+.top-center1{
+    border-radius: 20px;
+    grid-area: top-center1;
+    background-color: white;
+}
+h1{
+    margin-left: 12%;
+    font-size: 55px;
+    color: black;
+}
+h4{
+    color: black;
+    margin-left: 12%;
+}
+.growthbtn{
+    height: 20%;
+    width: 30%;
+    background-color: white;
+    margin-left: 12%;
+    margin-top: 10%;
+    border-radius: 15px;
+    display: flex;
+    gap: 10px;
+    border: 1px solid lightgrey;
+}
+.growthbtn h4{
+    position: relative;
+    top: 25%;
+    color: red;
+}
+.growthbtn img{
+    position: relative;
+    top: 15%;
+    left: 10%;
+}
+.top-center1 p{
+    position: absolute;
+    top: 23%;
+    left: 35%;
+    color: black;
+    font-size: 12px;
+}
+.heart{
+    height: 40px;
+    width: 40px;
+    background-color: hsl(346, 68%, 87%);
+    position: absolute;
+    left: 40%;
+    bottom: 91%;
+    border-radius: 15px;
+}
+.heart img{
+    margin: 15%;
+}
+.top-center2{
+    border-radius: 20px;
+    grid-area: top-center2;
+    background-color: white;
+}
+.top-center2 h3{
+    margin: 7%;
+    color: black;
+}
+.top-center2 h1{
+    margin: 7%;
+    position: relative;
+    bottom: 10%;
+}
+.top-center2 p{
+    margin: 7%;
+    position: relative;
+    bottom: 20%;
+    font-size: 20px;
+    color: rgb(88, 203, 88);
+}
+.box{
+    position: absolute;
+    height: 10%;
+    width: 5%;
+    bottom: 75%;
+    left: 68%;
+    background-color: rgb(249, 232, 235);
+    border-radius: 20px;
+}
+.box img{
+    margin: 15%;
+}
+#last{
+    position: relative;
+    bottom: 34%;
+    font-size: 12px;
+    color: black;
+}
+.bottom-center1{
+    border-radius: 20px;
+    grid-area: bottom-center1;
+    background-color: white;
+}
+.bottom-center1 h3{
+    position: relative;
+    top: 12%;
+    left: 12%;
+}
+.bottom-center1 h5{
+    position: relative;
+    top: 14%;
+    left: 12%;
+}
+.bottom-center1 p{
+    position: relative;
+    left: 12%;
+    top: 30%;
+    font-size: 72%;
+}
+.bottombox1 p{
+    background-color: yellow;
+    position: relative;
+    top: 30%;
+}
+.bottom-center2{
+    border-radius: 20px;
+    grid-area: bottom-center2;
+    background-color: rgb(244, 235, 236);
+    overflow: hidden;
+}
+.bottom-center2 h6{
+    position: relative;
+    top: 12%;
+    left: 8%;
+}
+.bottom-center2 p{
+    position: relative;
+    top: 8%;
+    left: 8%;
+}
+.explorebtn{
+    height: 25%;
+    width: 25%;
+    background-color: black;
+    color: white;
+    border-radius: 15px;
+    position: relative;
+    top: 18%;
+    left: 8%;
+}
+.explorebtn p{
+    position: relative;
+    top: 25%;
+    left: 10%;
+    font-size: 12px;   
+}
+.explorebtn img{
+    position: relative;
+    bottom: 40%;
+    left: 75%;
+}
+.rightcircle{
+    height: 95px;
+    width: 90px;
+    background-color: pink;
+    position: relative;
+    bottom: 45%;
+    left: 83%;
+    border-radius: 35px;
+}
+.design1{
+    position: absolute;
+    left: 70%;
+    bottom: -9px;
+}
+
+
